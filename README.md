@@ -132,3 +132,8 @@ painel-chikungunya-sinan/
 
 **Kamilla Araújo Leite** — Sanitarista, Residência Multiprofissional em Vigilância em Saúde (UnB/FS).
 Sala de Situação de Saúde da Região de Saúde Norte — NVEPI/DIRAPS, SES-DF.
+
+Uma primeira versão deste painel foi elaborada por:
+
+- **Luiza Sousa da Silva** — Médica veterinária, especialista em Vigilância em Saúde (UnB/HUB)
+- **Bianca Mayra de Moraes Alves Fragoso** — Enfermeira, especialista em Vigilância em Saúde (UnB/HUB)
